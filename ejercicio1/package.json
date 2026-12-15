@@ -1,0 +1,10 @@
+{
+  "name": "ejercicio1-teclado",
+  "version": "1.0.0",
+  "description": "Enunciado 1 - Pulsaciones en teclado telefónico",
+  "main": "teclado.js",
+  "scripts": {
+    "start": "node teclado.js",
+    "test": "node --test"
+  }
+}
