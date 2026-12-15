@@ -40,7 +40,7 @@ export class MongoProductRepository extends ProductRepository {
 
   async updateStock(id: number, stock: number): Promise<Product | null> {
     const doc = await this.model
-      .findOneAndUpdate({ id }, { stock }, { new: true })
+      .findOneAndUpdate({ id }, { stock }, { returnDocument: 'after' })
       .lean();
     return doc ? this.toProduct(doc) : null;
   }
